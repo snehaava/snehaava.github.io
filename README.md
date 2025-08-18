@@ -7,8 +7,11 @@
 ---
 
 ## Hello!
+**Data Science and Computer Science professional** with expertise in **Python, R, SQL, machine learning, and big data technologies**.  
+Experienced in developing **predictive models, medical image analysis systems, and data-driven decision support tools**.  
+Proven track record in **data analysis, visualization, and mentorship**, with industry experience at **Byju’s** and **Vedantu**, where I impacted thousands of learners and educators globally.  
+Certified in **Tableau and Microsoft Azure**, with strong skills in **leadership, collaboration, and analytical problem-solving** to drive innovation and real-world impact.  
 
-Data Science and Computer Science professional with expertise in Python, R, SQL, machine learning, and big data technologies. Experienced in developing predictive models, medical image analysis systems, and data-driven decision support tools. Proven track record in data analysis, visualization, and mentorship, with industry experience at Byju’s and Vedantu, where I impacted thousands of learners and educators globally. Certified in Tableau and Microsoft Azure, with strong skills in leadership, collaboration, and analytical problem-solving to drive innovation and real-world impact.
 ---
 
 ## Featured Projects  
