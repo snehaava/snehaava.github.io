@@ -7,17 +7,24 @@
 ---
 
 ## Hello!
-**Data Science and Computer Science professional** with expertise in **Python, R, SQL, machine learning, and big data technologies**.  
-Experienced in developing **predictive models, medical image analysis systems, and data-driven decision support tools**.  
-Proven track record in **data analysis, visualization, and mentorship**, with industry experience at **Byju’s** and **Vedantu**, where I impacted thousands of learners and educators globally.  
-Certified in **Tableau and Microsoft Azure**, with strong skills in **leadership, collaboration, and analytical problem-solving** to drive innovation and real-world impact.  
+Aspiring researcher with a Master's degree in Data Science and Applied Analytics (Distinction) and a Bachelor's degree in
+Computer Science and Engineering. Strong academic foundation in statistical analysis, machine learning, predictive
+modelling and computational methods, with practical experience applying data-driven techniques to real-world problems.
+Experienced in Python, deep learning, data preprocessing, feature engineering and model evaluation, with academic
+projects involving diabetic retinopathy detection, breast cancer classification and time-series forecasting. Passionate about
+pursuing research at the intersection of data science, artificial intelligence and healthcare, particularly in clinical risk
+prediction, healthcare analytics and early disease detection. Eager to contribute to impactful research, develop robust and
+interpretable predictive models, and further strengthen expertise through doctoral study. 
 
 ---
 
 ## Featured Projects  
 
 🔹 **Weather Forecasting for Agriculture** 
-Machine learning models predicting temperature, rainfall, and humidity for better crop planning.  
+Built predictive time-series models for temperature, rainfall, and humidity forecasting using Python andScikit-learn.
+Engineered temporal features including lag variables and rolling statistics to improve predictive performance.
+Evaluated forecasting accuracy using RMSE, MAE and R² metrics.
+Automated preprocessing pipelines using Pandas and NumPy. 
 
 🔹 **Diabetic Retinopathy Detection**
 Deep learning pipeline analyzing retinal fundus images for early diagnosis.  
