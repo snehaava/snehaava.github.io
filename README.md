@@ -1,4 +1,4 @@
-# Sneha Kokkenchery  
+# SNEHA KOKKENCHERY 
 
 📍 Lincoln, United Kingdom  
 📧 [snehaava2298@gmail.com](mailto:snehaava2298@gmail.com)  
@@ -17,6 +17,18 @@ modelling, and data-driven decision-making across diverse application domains. S
 innovative, interpretable, and reliable computational solutions to address complex real-world challenges.
 
 ---
+## RESEARCH INTERESTS
+
+🔹 Machine Learning and Artificial Intelligence: Predictive modelling, deep learning, classification, and intelligent
+computational methods.
+🔹 Data Mining and Explainable AI: Knowledge discovery, pattern recognition, and development of interpretable and reliable
+models.
+🔹 Time-Series Analysis and Predictive Analytics: Forecasting, statistical modelling, and data-driven decision-making.
+🔹 Computer Vision and Applied Data Science: Image processing and interdisciplinary applications across environmental
+science, agriculture, healthcare, and other domains.
+
+
+
 
 ## Featured Projects  
 
