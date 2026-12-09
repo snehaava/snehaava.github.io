@@ -20,9 +20,9 @@ innovative, interpretable, and reliable computational solutions to address compl
 ## RESEARCH INTERESTS
 
 🔹 Machine Learning and Artificial Intelligence: Predictive modelling, deep learning, classification, and intelligent
-computational methods.
+computational methods. <br /> 
 🔹 Data Mining and Explainable AI: Knowledge discovery, pattern recognition, and development of interpretable and reliable
-models.
+models. <br /> 
 🔹 Time-Series Analysis and Predictive Analytics: Forecasting, statistical modelling, and data-driven decision-making.
 🔹 Computer Vision and Applied Data Science: Image processing and interdisciplinary applications across environmental
 science, agriculture, healthcare, and other domains.
