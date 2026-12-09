@@ -6,15 +6,15 @@
 
 ---
 
-## Hello!
-Aspiring researcher with a Master's degree in Data Science and Applied Analytics (Distinction) and a Bachelor's degree in
-Computer Science and Engineering. Strong academic foundation in statistical analysis, machine learning, predictive
-modelling and computational methods, with practical experience applying data-driven techniques to real-world problems.
-Experienced in Python, deep learning, data preprocessing, feature engineering and model evaluation, with academic
-projects involving diabetic retinopathy detection, breast cancer classification and time-series forecasting. Passionate about
-pursuing research at the intersection of data science, artificial intelligence and healthcare, particularly in clinical risk
-prediction, healthcare analytics and early disease detection. Eager to contribute to impactful research, develop robust and
-interpretable predictive models, and further strengthen expertise through doctoral study. 
+## RESEARCH PROFILE
+
+Data Science graduate with a Master's degree in Data Science and Applied Analytics (Distinction) and a Bachelor's degree in
+Computer Science and Engineering. Experienced in developing machine learning and deep learning models for real-world
+applications, including agricultural weather forecasting, medical image analysis, and disease classification. Possesses a
+strong foundation in Python programming, statistical analysis, predictive modelling, data mining, feature engineering, and
+model evaluation. Interested in interdisciplinary research involving artificial intelligence, machine learning, computational
+modelling, and data-driven decision-making across diverse application domains. Seeking PhD opportunities to develop
+innovative, interpretable, and reliable computational solutions to address complex real-world challenges.
 
 ---
 
