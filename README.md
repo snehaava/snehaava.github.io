@@ -23,9 +23,9 @@ innovative, interpretable, and reliable computational solutions to address compl
 computational methods. <br /> 
 🔹 Data Mining and Explainable AI: Knowledge discovery, pattern recognition, and development of interpretable and reliable
 models. <br /> 
-🔹 Time-Series Analysis and Predictive Analytics: Forecasting, statistical modelling, and data-driven decision-making.
+🔹 Time-Series Analysis and Predictive Analytics: Forecasting, statistical modelling, and data-driven decision-making. <br /> 
 🔹 Computer Vision and Applied Data Science: Image processing and interdisciplinary applications across environmental
-science, agriculture, healthcare, and other domains.
+science, agriculture, healthcare, and other domains. <br /> 
 
 
 
